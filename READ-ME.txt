@@ -1,0 +1,10 @@
+From Press to Print, version 5 (follows the R4 manuscript). Open index.html (works offline).
+Keep the two PDF files in the same folder: slide 4 shows the poster and the manuscript.
+
+Placing your photographs
+1. Open index.html in Chrome or Safari and press E.
+2. Drop photographs on any slot. Drag inside a photograph to set the crop. Click a caption to write it.
+3. Click "Export layout.js".
+4. Put layout.js and the photographs in the figs folder, next to index.html. Reload.
+
+Keys: arrows or space to move, D for dark mode, E for placing figures.
